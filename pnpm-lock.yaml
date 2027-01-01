@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@fontsource-variable/public-sans':
-        specifier: ^5.3.0
-        version: 5.3.0
+        specifier: ^6.0.1
+        version: 6.0.1
       '@fontsource-variable/schibsted-grotesk':
         specifier: ^5.3.0
         version: 5.3.0
@@ -652,8 +652,8 @@ packages:
   '@floating-ui/utils@0.2.13':
     resolution: {integrity: sha512-5dSoJ3TQsGLtUbvINWs/cpQv8VIzMF7s3axJYsYdhE7D8CFVwT60c3RTEuXZVCmwlIp36dqaeBQ5mvy4c0A2jg==}
 
-  '@fontsource-variable/public-sans@5.3.0':
-    resolution: {integrity: sha512-AVfkmAt50BMXWpOO21FAntiJFKGX6xTc2dSL8dxtDteONe9IuRXJWGbs0EbG955vAMCq23ENeuopuW87cGWDSQ==}
+  '@fontsource-variable/public-sans@6.0.1':
+    resolution: {integrity: sha512-6A2JiIdb8PaBqPjeM024fi8WpLzuFtsXfydsGz3uUqZe59GdS+i1AWE3pBrCPwB7v6IvvY8d7vaAA35u47VvcQ==}
 
   '@fontsource-variable/schibsted-grotesk@5.3.0':
     resolution: {integrity: sha512-ndS6H/KICWANchlHF3q4UdZD+xrZ3Ji0rUobIuXlgvDUzDfqZDsVuXPXZb636nJZMHE9zZ9Fmwgqazm8hMB50Q==}
@@ -4187,7 +4187,7 @@ snapshots:
 
   '@floating-ui/utils@0.2.13': {}
 
-  '@fontsource-variable/public-sans@5.3.0': {}
+  '@fontsource-variable/public-sans@6.0.1': {}
 
   '@fontsource-variable/schibsted-grotesk@5.3.0': {}
 
